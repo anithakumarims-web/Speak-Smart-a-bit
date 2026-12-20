@@ -1,0 +1,321 @@
+{
+  "tests": [
+    {
+      "id": "test_daily_sprint",
+      "code": "SPR101",
+      "title": "Daily Verbal Warm-Up Sprint",
+      "description": "A crisp 10-minute timed sprint mixing Basic and Moderate grammar essentials to spark your daily streak.",
+      "difficulty": "Mixed",
+      "createdBy": "Faculty Desk",
+      "teacherNote": "Complete in one sitting to unlock your daily combo multiplier.",
+      "createdAt": "2026-12-19T11:53:51.463Z",
+      "isDailyChallenge": true,
+      "sections": [
+        {
+          "key": "parts_of_speech",
+          "label": "Parts of Speech",
+          "durationSeconds": 150,
+          "questionIds": [
+            "pos_b1",
+            "pos_m1"
+          ]
+        },
+        {
+          "key": "tenses",
+          "label": "Tenses & Aspect",
+          "durationSeconds": 150,
+          "questionIds": [
+            "ten_b1",
+            "ten_m1"
+          ]
+        },
+        {
+          "key": "verbs",
+          "label": "Verbs & Agreement",
+          "durationSeconds": 150,
+          "questionIds": [
+            "vrb_b1",
+            "vrb_m1"
+          ]
+        },
+        {
+          "key": "sentence_correction",
+          "label": "Sentence Correction",
+          "durationSeconds": 180,
+          "questionIds": [
+            "cor_b2",
+            "cor_m1"
+          ]
+        }
+      ],
+      "totalQuestions": 8,
+      "totalMinutes": 11
+    },
+    {
+      "id": "test_basic_track",
+      "code": "BAS204",
+      "title": "Foundations of Verbal Ability",
+      "description": "Full Basic-level assessment across parts of speech, tenses, verbs, voices, speech, reading comprehension, and essay writing.",
+      "difficulty": "Basic",
+      "createdBy": "Faculty Desk",
+      "teacherNote": "Focus on accuracy over speed — read every option before confirming.",
+      "createdAt": "2026-12-19T11:53:51.463Z",
+      "sections": [
+        {
+          "key": "parts_of_speech",
+          "label": "Parts of Speech",
+          "durationSeconds": 180,
+          "questionIds": [
+            "pos_b1",
+            "pos_b2"
+          ]
+        },
+        {
+          "key": "tenses",
+          "label": "Tenses & Aspect",
+          "durationSeconds": 180,
+          "questionIds": [
+            "ten_b1",
+            "ten_b2"
+          ]
+        },
+        {
+          "key": "verbs",
+          "label": "Verbs & Agreement",
+          "durationSeconds": 180,
+          "questionIds": [
+            "vrb_b1",
+            "vrb_b2"
+          ]
+        },
+        {
+          "key": "voices",
+          "label": "Active & Passive Voice",
+          "durationSeconds": 180,
+          "questionIds": [
+            "voi_b1",
+            "voi_b2"
+          ]
+        },
+        {
+          "key": "speeches",
+          "label": "Direct & Indirect Speech",
+          "durationSeconds": 180,
+          "questionIds": [
+            "sph_b1",
+            "sph_b2"
+          ]
+        },
+        {
+          "key": "reading_comprehension",
+          "label": "Reading Comprehension",
+          "durationSeconds": 300,
+          "questionIds": [
+            "rc_b1",
+            "rc_b2",
+            "rc_b3"
+          ]
+        },
+        {
+          "key": "essay_writing",
+          "label": "Essay Writing",
+          "durationSeconds": 420,
+          "questionIds": [],
+          "essayPromptId": "ess_basic"
+        }
+      ],
+      "totalQuestions": 14,
+      "totalMinutes": 27
+    },
+    {
+      "id": "test_moderate_track",
+      "code": "MOD510",
+      "title": "Placement Readiness Mock",
+      "description": "Moderate-tier diagnostic featuring conditionals, parallel structure, passive transformations, analytical reading, and persuasive writing.",
+      "difficulty": "Moderate",
+      "createdBy": "Faculty Desk",
+      "teacherNote": "Section timers auto-advance when time expires.",
+      "createdAt": "2026-12-19T11:53:51.463Z",
+      "sections": [
+        {
+          "key": "parts_of_speech",
+          "label": "Parts of Speech",
+          "durationSeconds": 180,
+          "questionIds": [
+            "pos_m1",
+            "pos_m2"
+          ]
+        },
+        {
+          "key": "tenses",
+          "label": "Tenses & Aspect",
+          "durationSeconds": 180,
+          "questionIds": [
+            "ten_m1",
+            "ten_m2"
+          ]
+        },
+        {
+          "key": "verbs",
+          "label": "Verbs & Agreement",
+          "durationSeconds": 180,
+          "questionIds": [
+            "vrb_m1",
+            "vrb_m2"
+          ]
+        },
+        {
+          "key": "voices",
+          "label": "Active & Passive Voice",
+          "durationSeconds": 210,
+          "questionIds": [
+            "voi_m1",
+            "voi_m2"
+          ]
+        },
+        {
+          "key": "sentence_correction",
+          "label": "Sentence Correction",
+          "durationSeconds": 240,
+          "questionIds": [
+            "cor_m1",
+            "cor_m2"
+          ]
+        },
+        {
+          "key": "speeches",
+          "label": "Direct & Indirect Speech",
+          "durationSeconds": 210,
+          "questionIds": [
+            "sph_m1",
+            "sph_m2"
+          ]
+        },
+        {
+          "key": "reading_comprehension",
+          "label": "Reading Comprehension",
+          "durationSeconds": 360,
+          "questionIds": [
+            "rc_m1",
+            "rc_m2",
+            "rc_m3"
+          ]
+        },
+        {
+          "key": "essay_writing",
+          "label": "Essay Writing",
+          "durationSeconds": 540,
+          "questionIds": [],
+          "essayPromptId": "ess_moderate"
+        }
+      ],
+      "totalQuestions": 16,
+      "totalMinutes": 35
+    },
+    {
+      "id": "test_advanced_track",
+      "code": "ADV809",
+      "title": "Mastery Rhetoric & Syntax Challenge",
+      "description": "Advanced track testing cleft syntax, mandative subjunctives, inversion, nuanced inference, and argumentative essay craft.",
+      "difficulty": "Advanced",
+      "createdBy": "Faculty Desk",
+      "teacherNote": "Designed to stretch top performers and sharpen exam poise.",
+      "createdAt": "2026-12-19T11:53:51.463Z",
+      "sections": [
+        {
+          "key": "parts_of_speech",
+          "label": "Parts of Speech",
+          "durationSeconds": 180,
+          "questionIds": [
+            "pos_a1",
+            "pos_a2"
+          ]
+        },
+        {
+          "key": "tenses",
+          "label": "Tenses & Aspect",
+          "durationSeconds": 180,
+          "questionIds": [
+            "ten_a1",
+            "ten_a2"
+          ]
+        },
+        {
+          "key": "verbs",
+          "label": "Verbs & Agreement",
+          "durationSeconds": 180,
+          "questionIds": [
+            "vrb_a1",
+            "vrb_a2"
+          ]
+        },
+        {
+          "key": "voices",
+          "label": "Active & Passive Voice",
+          "durationSeconds": 210,
+          "questionIds": [
+            "voi_a1",
+            "voi_a2"
+          ]
+        },
+        {
+          "key": "sentence_correction",
+          "label": "Sentence Correction",
+          "durationSeconds": 240,
+          "questionIds": [
+            "cor_a1",
+            "cor_a2"
+          ]
+        },
+        {
+          "key": "speeches",
+          "label": "Direct & Indirect Speech",
+          "durationSeconds": 210,
+          "questionIds": [
+            "sph_a1",
+            "sph_a2"
+          ]
+        },
+        {
+          "key": "reading_comprehension",
+          "label": "Reading Comprehension",
+          "durationSeconds": 420,
+          "questionIds": [
+            "rc_a1",
+            "rc_a2",
+            "rc_a3"
+          ]
+        },
+        {
+          "key": "essay_writing",
+          "label": "Essay Writing",
+          "durationSeconds": 600,
+          "questionIds": [],
+          "essayPromptId": "ess_advanced"
+        }
+      ],
+      "totalQuestions": 16,
+      "totalMinutes": 37
+    }
+  ],
+  "submissions": [],
+  "customQuestions": [
+    {
+      "id": "cq_493ac319",
+      "section": "parts_of_speech",
+      "difficulty": "Advanced",
+      "prompt": "preposition",
+      "options": [
+        "it",
+        "on",
+        "by",
+        "in"
+      ],
+      "correctIndex": 0,
+      "explanation": "Review the highlighted rule for this question.",
+      "microPraise": "Sharp grammatical instinct!"
+    }
+  ],
+  "customPassages": [],
+  "customEssays": []
+}

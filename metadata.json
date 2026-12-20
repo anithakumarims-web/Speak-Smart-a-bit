@@ -1,0 +1,8 @@
+{
+  "name": "  verbalquest",
+  "description": "Interactive verbal ability test portal with Basic, Moderate, and Advanced assessments, per-section timers, shareable student codes, detailed analytics, daily challenges, leaderboard, and teacher response review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
